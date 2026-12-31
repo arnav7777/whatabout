@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Once Upon a December</title>
+<title>To my Bommi!!</title>
 <style>
 *{box-sizing:border-box}
 :root{--paper:#f3e6ca;--ink:#382c29;--red:#9d3137;--gold:#e6b968;--hand:"Segoe Print","Bradley Hand","Comic Sans MS",cursive}
@@ -421,13 +421,125 @@ const theatre=$('theatre'),puppet=$('puppet'),modal=$('modal'),inside=$('inside'
 let current='intro',seen=new Set(),speechTimer,poseTimer,toastTimer,entryTimer,photo;
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const defaults=[
-{title:'The first hello',message:'Do you remember how it all started?\n\nOne ordinary conversation, a little awkwardness, and absolutely no idea that you would become such an important part of my world.',reaction:'This is where our story began!'},
-{title:'Our little adventures',message:'The wrong turns, the last-minute plans, the places we found by accident…\n\nI think my favourite part of every adventure was having you there.',reaction:'Can we go on another adventure?'},
-{title:'Midnight conversations',message:'We said goodnight at least five times and somehow kept talking.\n\nI hope we never run out of things to tell each other, even when the rest of the world is asleep.',reaction:'Just five more minutes…'},
-{title:'All those silly days',message:'Some of our best memories would make absolutely no sense to anyone else.\n\nThat is exactly what makes them ours.',reaction:'Hehe… I remember this one!'},
-{title:'Thank you, you',message:'For listening to me, believing in me, and making ordinary days feel a little more special.\n\nThere are so many small things you do that I will always be grateful for.',reaction:'You deserve a very big hug.'},
-{title:'A wish for us',message:'I wish for more photographs, more unexpected adventures, more laughter and more moments where we forget to check the time.\n\nThere is still so much of our story left to write.',reaction:'Make a wish! Quick!'},
-{title:'New Year letter',message:'If I could wrap up every little moment we shared this year, I would give them all back to you in a box tied with a red ribbon.\n\nHere’s to another year of us, and all the beautiful memories we haven’t made yet.\n\nWith love, always. ♡'}
+  {
+    title: 'Our first trip of the year ♡',
+    message: `Our first little escape after the New Year… Uran Beach! ❤️
+
+    A new year, a beautiful beach, and two people who just couldn't keep their hands off each other. 
+
+    But honestly, the best part wasn't the beach or the beautiful surroundings. It was stealing those kisses, holding you close and seeing you in those gorgeous outfits.
+
+    If this was how we started the year, I already knew it was going to be special.
+
+    And between us… I wouldn't mind recreating that little beach magic again. 😉`,
+    reaction: 'One more beach date… and a few more kisses? 💋'
+  },
+
+  {
+    title: 'Our little Holi, our little world',
+    message: `Holi, but a little differently this time! 🌸
+
+    We met everyone, shared the colours, laughed, enjoyed and made memories together.
+
+    But somewhere between all that gulal on your face and those little moments, I found myself getting lost in just you.
+
+    I loved seeing you enjoy yourself, being silly together and having our own little world even when everyone was around.
+
+    There's something beautiful about being surrounded by people and still finding your favourite person in the crowd.
+
+    And that gulal on your face? Definitely one of my favourite sights! ❤️`,
+    reaction: 'You + gulal + that smile = perfection! 🥹'
+  },
+
+  {
+    title: 'Our first Diwali at home ✨',
+    message: `Our first Diwali together at home… and what a lovely one it was!
+
+    From the little jamming session to creating those perfect reels, laughing, recording and probably doing a hundred retakes just to get one right.
+
+    And can we please talk about that golden dress of yours?
+
+    You looked absolutely breathtaking. The way that golden outfit complemented you… honestly, you looked like you were glowing brighter than the Diwali lights themselves.
+
+    If I had to pick my favourite light that evening, it would still be you. ❤️`,
+    reaction: 'That golden dress deserves its own photoshoot! ✨'
+  },
+
+  {
+    title: 'The midnight queen 👑',
+    message: `Who needs a proper photoshoot schedule when we have midnight and a camera? 😂
+
+    Those late-night Diwali pictures turned into some of the loveliest memories.
+
+    But seriously, look at you!
+
+    You looked nothing less than a queen. So graceful, so beautiful and effortlessly elegant.
+
+    I remember looking at you and thinking how someone could look this pretty without even trying.
+
+    I hope I get a thousand more chances to admire you like this, steal pictures of you and remind you just how beautiful you are.`,
+    reaction: 'My queen, always! 👑❤️'
+  },
+
+  {
+    title: 'Our last photograph of 2026',
+    message: `And here we are… our last photograph of 2026. ❤️
+
+    When I look back, I see so much more than just photographs.
+
+    I see all the adventures, the unexpected plans, the new challenges, the laughter, the little victories and all the moments that brought us here.
+
+    We've both grown, evolved and discovered new sides of ourselves along the way. Life has changed in so many ways, and somehow we've collected so many beautiful memories together.
+
+    I'm genuinely proud of how far we've come, individually and together.
+
+    And if there's one thing I wish for, it's that we keep choosing to grow, explore, support and stand beside each other.
+
+    Here's to a lifetime of adventures, countless new chapters and a journey that keeps getting more beautiful with time.
+
+    We've come this far… and I hope this is only the beginning. ♡`,
+    reaction: 'Our story has so many chapters left! 🥹'
+  },
+
+  {
+    title: 'A wish for our sporty souls ⚽',
+    message: `One thing I absolutely love about us is that there's always something new to try!
+
+    From adventures to challenges, and now adding another sport to our ever-growing list.
+
+    I love that we both have this sporty side, that little competitive spirit, the excitement of learning something new and the joy of playing together.
+
+    I hope we never lose this part of ourselves.
+
+    More games, more challenges, more friendly competitions, more celebrations and obviously… a little bit of teasing when one of us loses!
+
+    May we always keep finding new things to experience together, keep pushing each other and keep having fun along the way.
+
+    Because honestly, having you as my favourite teammate makes every game better.`,
+    reaction: 'New sport unlocked! But who's winning? 😉'
+  },
+
+  {
+    title: 'A New Year letter, just for you ♡',
+    message: `If there's one thing 2026 has taught me, it's how beautiful life can become when you have someone special to share its little moments with.
+
+    Every trip, every conversation, every silly photograph, every celebration and every unexpected adventure has added another little piece to our story.
+
+    I don't want us to stop being curious about life. I want more places to explore, more sports to try, more midnight conversations, more spontaneous plans and more reasons to laugh until our stomachs hurt.
+
+    I hope we continue growing into better versions of ourselves while always making space for each other.
+
+    I don't expect every day to be perfect. I just hope that through all the changes, challenges and new chapters, we continue finding happiness in the little things and choosing to walk forward together.
+
+    Thank you for being such a beautiful part of my 2026.
+
+    Here's to everything we've been, everything we are and everything we're yet to become.
+
+    Happy New Year, my favourite person.
+
+    With all my love, always. ♡`,
+    reaction: 'To a lifetime of us. ❤️'
+  }
 ];
 let memories=structuredClone(defaults);
 try{let x=JSON.parse(localStorage.getItem('winter_marionette_2027'));if(Array.isArray(x)&&x.length===7)memories=x}catch{}
