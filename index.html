@@ -356,8 +356,8 @@ dialog{padding:26px}
 <div id="intro">
 <div class="tape"></div>
 <div class="paper">
-<div class="kicker">The little winter theatre</div>
-<h1>Once Upon<br><em>a December</em></h1>
+<div class="kicker">The little yearly theatre</div>
+<h1>Once Upon<br><em>a in 2026</em></h1>
 <svg class="ornament" viewBox="0 0 145 35">
 <g stroke="#805336" fill="none" stroke-width="1.5" stroke-linecap="round">
 <path d="M8 19Q37 12 66 18M80 18Q108 10 138 19"/>
@@ -368,7 +368,7 @@ dialog{padding:26px}
 <p class="introtext">A little show about you, me,<br>and the moments in between.</p>
 <button class="ticket" onclick="enter()">
 <span class="stub">ADMIT ONE</span>
-<span class="ticketmain"><small>CHRISTMAS · 2026</small>Open the curtains →</span>
+<span class="ticketmain"><small>Our Year · 2026</small>Open the curtains →</span>
 </button>
 <p class="fine">Turn on sound &nbsp;·&nbsp; Tap the little puppet!</p>
 </div>
@@ -420,7 +420,7 @@ const $=id=>document.getElementById(id);
 const theatre=$('theatre'),puppet=$('puppet'),modal=$('modal'),inside=$('inside');
 let current='intro',seen=new Set(),speechTimer,poseTimer,toastTimer,entryTimer,photo;
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const memories=[
+const defaults=[
   {
     title: 'Our first trip of the year ♡',
     message: `Our first little escape after the New Year… Uran Beach! ❤️
