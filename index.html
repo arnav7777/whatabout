@@ -546,8 +546,17 @@ let scenes=[
 ];
 return `<svg viewBox="0 0 260 160" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Hand-drawn winter scene"><rect width="260" height="160" fill="${['#314b5d','#658890','#1c3346','#50838a','#46675c','#21374b'][i]}"/>${dots}<g filter="url(#sketch)" stroke="#42352c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${scenes[i]}</g><rect width="260" height="160" fill="url(#hatch)" opacity=".12"/></svg>`;
 }
+const memoryPhotos=[
+'memories/memory-1.jpeg',
+'memories/memory-2.jpeg',
+'memories/memory-3.jpeg',
+'memories/memory-4.jpeg',
+'memories/memory-5.jpeg',
+'memories/memory-6.jpeg'
+];
 function picture(i){
-return memories[i].photo?`<img src="${safe(memories[i].photo)}" alt="${safe(memories[i].title)}">`:illustration(i)
+const src=memories[i].photo||memoryPhotos[i];
+return src?`<img src="${safe(src)}" alt="${safe(memories[i].title)}">`:illustration(i)
 }
 function render(){
 let ropes=['one','two'].map(c=>`<svg class="rope ${c}" viewBox="0 0 700 36" preserveAspectRatio="none"><path d="M0 3Q350 38 700 3" fill="none" stroke="#c5a579" stroke-width="3"/><path d="M0 6Q350 41 700 6" fill="none" stroke="#70513d" stroke-width="1"/></svg>`).join('');
